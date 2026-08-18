@@ -38,9 +38,6 @@ Ushbu loyiha **Jo'rayev Kamronbek**ning shaxsiy Full-Stack portfolio veb-sayti h
 developer-portfolio/
 ├── index.html        # Asosiy HTML tuzilishi va bo'limlar
 
-👨‍💻 Dasturchi Haqida
-Ism-sharif: Jo'rayev Kamronbek
-Yo'nalish: Full-Stack Web Developer
 GitHub: @kamronbek1021
 ├── style.css         # Maxsus CSS animationlar va stillar
 ├── script.js        # Tailwind konfiguratsiyasi va client skriptlar
