@@ -1,0 +1,17 @@
+body {
+    background-color: #08090c;
+    color: #e2e8f0;
+}
+
+.orange-glow {
+    box-shadow: 0 0 50px -10px rgba(255, 107, 0, 0.3);
+}
+
+.card-border {
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+}
+
+.card-border:hover {
+    border-color: rgba(255, 107, 0, 0.4);
+}

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamronbek | Developer Portfolio</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Custom Script & Tailwind Config -->
+    <script src="script.js"></script>
+</head>
+<body class="font-sans antialiased selection:bg-orangePrimary selection:text-white">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-darkBg/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2 font-bold text-xl text-white tracking-wide">
+                <span class="text-orangePrimary font-mono text-2xl">&lt;/&gt;</span> KAMRONBEK DEV
+            </a>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+                <a href="#home" class="hover:text-orangePrimary transition-colors">Home</a>
+                <a href="#about" class="hover:text-orangePrimary transition-colors">About</a>
+                <a href="#services" class="hover:text-orangePrimary transition-colors">Services</a>
+                <a href="#skills" class="hover:text-orangePrimary transition-colors">Skills</a>
+                <a href="#projects" class="hover:text-orangePrimary transition-colors">Projects</a>
+                <a href="#contact" class="hover:text-orangePrimary transition-colors">Contact</a>
+            </nav>
+            <a href="#contact" class="px-5 py-2.5 rounded-full border border-orangePrimary text-orangePrimary hover:bg-orangePrimary hover:text-white text-sm font-semibold transition-all duration-300 flex items-center gap-2">
+                Let's Talk <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-32 pb-20 px-6 max-w-7xl mx-auto min-h-screen flex items-center">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center w-full">
+            <div class="lg:col-span-7 space-y-6">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-orangePrimary/10 border border-orangePrimary/30 text-orangePrimary text-xs font-bold uppercase tracking-wider">
+                    Full-Stack Developer
+                </div>
+                <h1 class="text-4xl sm:text-6xl font-extrabold text-white leading-tight">
+                    Building Scalable <br> Digital Solutions <br>
+                    <span class="text-transparent bg-clip-text bg-gradient-to-r from-orangePrimary to-amber-400">That Drive Results</span>
+                </h1>
+                <p class="text-gray-400 text-base sm:text-lg max-w-xl">
+                    I craft high-performance web applications with modern technologies and clean code. From idea to deployment, I build ecosystems that make an impact.
+                </p>
+                <div class="flex flex-wrap items-center gap-4 pt-2">
+                    <a href="#projects" class="px-7 py-3.5 rounded-xl bg-orangePrimary text-white font-semibold hover:bg-orangeHover transition-all flex items-center gap-2 shadow-lg shadow-orangePrimary/25">
+                        View My Work <i class="fa-solid fa-arrow-right text-sm"></i>
+                    </a>
+                    <a href="#" class="px-7 py-3.5 rounded-xl bg-white/5 border border-white/10 text-white font-semibold hover:bg-white/10 transition-all flex items-center gap-2">
+                        Download CV <i class="fa-solid fa-download text-sm"></i>
+                    </a>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-8 border-t border-white/10">
+                    <div>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-white">4+</h3>
+                        <p class="text-xs text-gray-400 uppercase mt-1">Years Experience</p>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-white">25+</h3>
+                        <p class="text-xs text-gray-400 uppercase mt-1">Projects Completed</p>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-white">18+</h3>
+                        <p class="text-xs text-gray-400 uppercase mt-1">Happy Clients</p>
+                    </div>
+                    <div>
+                        <h3 class="text-2xl sm:text-3xl font-bold text-white">100%</h3>
+                        <p class="text-xs text-gray-400 uppercase mt-1">Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hero Image / Avatar Container -->
+            <div class="lg:col-span-5 relative flex justify-center">
+                <div class="absolute w-72 h-72 sm:w-96 sm:h-96 bg-orangePrimary/20 rounded-full blur-3xl -z-10"></div>
+                <div class="relative w-full max-w-md bg-gradient-to-b from-orangePrimary/20 to-transparent p-1 rounded-3xl">
+                    <div class="bg-darkBg rounded-[22px] overflow-hidden border border-white/10 p-2">
+                        <img src="https://via.placeholder.com/500x600/111827/ff6b00?text=Kamronbek+Dev" alt="Kamronbek" class="w-full h-auto rounded-2xl object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 px-6 max-w-7xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+            <p class="text-orangePrimary text-xs font-bold uppercase tracking-widest">Services</p>
+            <h2 class="text-3xl sm:text-4xl font-bold text-white">What I Can Do For You</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Service 1 -->
+            <div class="card-border bg-cardBg p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="w-12 h-12 rounded-xl bg-orangePrimary/10 border border-orangePrimary/30 flex items-center justify-center text-orangePrimary mb-6">
+                    <i class="fa-solid fa-code text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Web Development</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">Custom websites and web applications built with modern technologies.</p>
+                <a href="#contact" class="text-orangePrimary text-sm font-semibold flex items-center gap-2 hover:underline">Learn More <i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="card-border bg-cardBg p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="w-12 h-12 rounded-xl bg-orangePrimary/10 border border-orangePrimary/30 flex items-center justify-center text-orangePrimary mb-6">
+                    <i class="fa-solid fa-laptop-code text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Frontend Development</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">Responsive and interactive interfaces using React, Redux, and Tailwind CSS.</p>
+                <a href="#contact" class="text-orangePrimary text-sm font-semibold flex items-center gap-2 hover:underline">Learn More <i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="card-border bg-cardBg p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="w-12 h-12 rounded-xl bg-orangePrimary/10 border border-orangePrimary/30 flex items-center justify-center text-orangePrimary mb-6">
+                    <i class="fa-solid fa-server text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Backend Development</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">Robust RESTful APIs and server-side applications with Node.js and Express.</p>
+                <a href="#contact" class="text-orangePrimary text-sm font-semibold flex items-center gap-2 hover:underline">Learn More <i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="card-border bg-cardBg p-8 rounded-2xl transition-all duration-300 hover:-translate-y-2">
+                <div class="w-12 h-12 rounded-xl bg-orangePrimary/10 border border-orangePrimary/30 flex items-center justify-center text-orangePrimary mb-6">
+                    <i class="fa-solid fa-database text-xl"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-3">Database & DevOps</h3>
+                <p class="text-gray-400 text-sm leading-relaxed mb-6">Database design, optimization, and deployment using MongoDB, Docker, and AWS.</p>
+                <a href="#contact" class="text-orangePrimary text-sm font-semibold flex items-center gap-2 hover:underline">Learn More <i class="fa-solid fa-arrow-right text-xs"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section id="skills" class="py-16 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-12">
+            <p class="text-orangePrimary text-xs font-bold uppercase tracking-widest">Tech Stack</p>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white mt-2">Technologies I Work With</h2>
+        </div>
+        <div class="flex flex-wrap justify-center items-center gap-4">
+            <span class="px-5 py-3 rounded-xl card-border bg-cardBg text-sm font-semibold flex items-center gap-2"><i class="fa-brands fa-js text-yellow-400 text-lg"></i> JavaScript</span>
+            <span class="px-5 py-3 rounded-xl card-border bg-cardBg text-sm font-semibold flex items-center gap-2"><i class="fa-brands fa-react text-cyan-400 text-lg"></i> React.js</span>
+            <span class="px-5 py-3 rounded-xl card-border bg-cardBg text-sm font-semibold flex items-center gap-2"><i class="fa-brands fa-node-js text-green-500 text-lg"></i> Node.js</span>
+            <span class="px-5 py-3 rounded-xl card-border bg-cardBg text-sm font-semibold flex items-center gap-2"><i class="fa-solid fa-database text-green-400 text-lg"></i> MongoDB</span>
+            <span class="px-5 py-3 rounded-xl card-border bg-cardBg text-sm font-semibold flex items-center gap-2"><i class="fa-brands fa-css3-alt text-blue-400 text-lg"></i> Tailwind CSS</span>
+            <span class="px-5 py-3 rounded-xl card-border bg-cardBg text-sm font-semibold flex items-center gap-2"><i class="fa-brands fa-docker text-blue-500 text-lg"></i> Docker</span>
+            <span class="px-5 py-3 rounded-xl card-border bg-cardBg text-sm font-semibold flex items-center gap-2"><i class="fa-brands fa-git-alt text-orange-500 text-lg"></i> Git</span>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="mt-20 border-t border-white/10 bg-black/50 pt-16 pb-12 px-6">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-10 mb-12">
+            <div class="space-y-4 md:col-span-1">
+                <a href="#" class="flex items-center gap-2 font-bold text-xl text-white">
+                    <span class="text-orangePrimary font-mono text-2xl">&lt;/&gt;</span> KAMRONBEK DEV
+                </a>
+                <p class="text-gray-400 text-sm">Building digital solutions that are fast, scalable, and user-friendly.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li><a href="#home" class="hover:text-white">Home</a></li>
+                    <li><a href="#about" class="hover:text-white">About</a></li>
+                    <li><a href="#services" class="hover:text-white">Services</a></li>
+                    <li><a href="#projects" class="hover:text-white">Projects</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Services</h4>
+                <ul class="space-y-2 text-sm text-gray-400">
+                    <li>Web Development</li>
+                    <li>Frontend Development</li>
+                    <li>Backend Development</li>
+                    <li>Database & DevOps</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-4">Contact Info</h4>
+                <p class="text-sm text-gray-400 flex items-center gap-2 mb-2"><i class="fa-solid fa-envelope text-orangePrimary"></i> hello@kamronbek.dev</p>
+                <p class="text-sm text-gray-400 flex items-center gap-2"><i class="fa-solid fa-location-dot text-orangePrimary"></i> Tashkent, Uzbekistan</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-white/10 pt-6 text-center text-xs text-gray-500">
+            © 2026 Kamronbek Dev. All rights reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
