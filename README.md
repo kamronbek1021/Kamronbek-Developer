@@ -5,8 +5,8 @@ Ushbu loyiha **Jo'rayev Kamronbek**ning shaxsiy Full-Stack portfolio veb-sayti h
 
 ## 🌐 Jonli Demo & Havolalar
 
-- 🔗 **Live Demo (Sayt havolasi):** [https://kamronbek-portfolio.onrender.com](https://kamronbek-developer.onrender.com)
-- 💻 **GitHub Repositoriyasi:** [https://github.com/kamronbek1021/developer-portfolio](https://github.com/kamronbek1021/developer)
+- 🔗 **Live Demo (Sayt havolasi):** [https://kamronbek-developer.onrender.com](https://kamronbek-developer.onrender.com)
+- 💻 **GitHub Repositoriyasi:** [https://github.com/kamronbek1021/developer](https://github.com/kamronbek1021/developer)
 - 👤 **Dasturchi Profili:** [@kamronbek1021](https://github.com/kamronbek1021)
 
 ---
